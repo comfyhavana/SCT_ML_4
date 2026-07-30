@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment Variables
+.env
+
+# Generated Outputs
+outputs/
+outputs_old/
+
+# Dataset
+dataset/
+
+# Trained Models
+*.pth
+
+# Saved Objects
+*.pkl
+*.joblib
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
