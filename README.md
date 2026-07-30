@@ -24,6 +24,14 @@ Splitting happens only after successful landmark extraction. This prevents a
 gesture class from disappearing from validation or test because MediaPipe could
 not detect a hand in its subject-specific images.
 
+## Dataset
+
+Download the LeapGestRecog dataset from:
+
+https://www.kaggle.com/datasets/gti-upm/leapgestrecog
+
+Extract it into the project root:
+
 ## Dataset layout
 
 Place the original dataset in this layout:
